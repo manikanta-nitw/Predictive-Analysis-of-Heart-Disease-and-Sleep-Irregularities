@@ -1,15 +1,98 @@
-Abstract:
-                Using the KNIME Analytics Platform, a predictive model for heart disease and sleep irregularity was developed through machine learning techniques. Cleaned, trained, and evaluated health care attributes relating to cardiovascular and sleep areas were used in developing an accurate predictive model. Given the current strength of a Random Forest model with healthcare data, it has been deemed suitable for use within this study. The project workflow of KNIME involved data preprocessing, handling missing values, partitioning of data, training models, and performance evaluation. Resulting Model End With model helps to detect early health issues and motivate preventative healthcare.
-                 This model can be able to predict who has a greater chance of heart disease by looking at the data on sleep patterns and associated factors with heart disease, for example, age, blood pressure, cholesterol. Early detection allows health practitioners to begin advising preventive measures in time.
-            This project can thereby address the importance of sleep with regards to heart health. Through correlations between irregularities in sleep and heart disease, awareness about such sleep patterns being essential to heart health could be fostered.
+🌟 Abstract
 
-            
-Introduction:
-                             Heart disease is still among the major causes of death around the world, and new studies have revealed that abnormal sleep patterns present a critical risk factor for heart conditions .This project aims to develop predictions of heart disease risk based on combinations of irregular sleep patterns and other health indicators using machine learning.The project uses data science techniques to identify patterns and relationships between sleep behavior and cardiovascular health: as a source for early detection and preventive care.
-                 With KNIME, the steps in data preprocessing, feature engineering, and model evaluation become easier to follow, thus allowing for automation of repetitive processes. Being more efficient with large datasets might therefore bring the operations of making predictions about heart disease risk closer together.
-### 🔄 Data Flow
-![Dataflow](IMAGES/Knime-dataFlow.jpg)
+Using the KNIME Analytics Platform, this project develops an intelligent predictive system to analyze and forecast the risk of heart disease and sleep irregularities. The dataset—containing cardiovascular parameters and sleep-related attributes—is cleaned, transformed, and processed using KNIME’s workflow-based machine learning environment.
 
+A Random Forest classifier was selected due to its strong performance on healthcare data, offering reliable predictions and handling complex feature interactions. The workflow includes:
 
+✔ Data preprocessing
 
+✔ Handling missing values
 
+✔ Feature engineering
+
+✔ Partitioning into training/testing sets
+
+✔ Model training & evaluation
+
+The model predicts individuals with a higher likelihood of heart disease by examining sleep behavior patterns along with attributes such as age, blood pressure, cholesterol, and lifestyle indicators.
+This analysis reinforces the connection between sleep health and cardiovascular health, supporting early detection and preventive healthcare efforts.
+
+📘 Introduction
+
+Heart disease remains a leading global cause of mortality. Recent studies emphasize that irregular sleep patterns significantly increase cardiovascular risk. This project aims to build a predictive model that evaluates heart disease risk based on sleep patterns combined with clinical and lifestyle health indicators.
+
+Using KNIME, the entire data science pipeline—preprocessing, feature engineering, model evaluation, and visualization—is designed efficiently. KNIME’s node-based environment makes it easy to automate large data workflows and derive meaningful insights from healthcare data.
+This project ultimately demonstrates how machine learning can enhance early risk detection and support preventive medical decision-making.
+
+🔄 Data Flow
+
+📚 Related Work
+🔬 Predictive Analytics in Healthcare
+
+Predictive analytics plays a central role in early disease detection, personalized treatment planning, and outcome monitoring. Machine learning techniques help identify critical risk factors — such as sleep irregularities — that influence cardiovascular health.
+
+❤️ Heart Disease Prediction Models
+
+Existing research commonly uses Decision Trees, Random Forest, Logistic Regression, and SVM for predicting heart disease.
+Random Forest, in particular, shows high accuracy.
+In KNIME, the Random Forest Learner and Scorer nodes enable efficient training and evaluation on these health-related datasets.
+
+😴 Sleep Disorders & Cardiovascular Health
+
+Studies show strong correlations between poor sleep patterns and increased risk of hypertension, diabetes, and heart disease.
+In KNIME, sleep-related datasets are processed with nodes like Missing Value, Column Filter, and Time-series operators, enhancing prediction accuracy and feature relevance.
+
+🧪 Experimentation & Workflow
+
+The KNIME workflow is composed of the following key nodes and steps:
+
+CSV Reader – Loads heart disease & sleep datasets
+
+Column Filter – Removes irrelevant attributes
+
+Missing Value – Handles missing or incomplete data
+
+Rule Engine – Creates new risk-related features
+
+Partitioning – Splits data into training/testing sets
+
+Random Forest Learner – Builds the predictive model
+
+Random Forest Predictor – Predicts outcomes
+
+Scorer – Evaluates accuracy, sensitivity, specificity
+
+Joiner – Merges actual vs predicted values
+
+CSV Writer – Exports results for documentation
+
+🧩 Workflow
+![Dataflow](IMAGES/Knime-dataflow.jpg)
+![Workflow](IMAGES/Knime-WorkFlow.jpg)
+
+📈 ROC Curve
+![ROC Curve](IMAGES/ROC-Knime.jpg)
+📝 Results
+![Results](IMAGES/Results.jpg)
+🏁 Conclusion
+
+This project demonstrates the effectiveness of applying machine learning—especially the Random Forest model—on multidimensional healthcare and sleep datasets. Accurate preprocessing and carefully selected features significantly improved prediction performance.
+
+The workflow highlights the importance of:
+
+✔ Appropriate partitioning
+
+✔ Strong feature engineering
+
+✔ Effective model evaluation
+
+The model offers valuable insights for early detection of heart disease risk, especially in individuals with irregular sleep patterns. These insights can support healthcare professionals in recommending timely interventions and lifestyle adjustments.
+Future enhancements may include integrating real-time sleep data from wearable devices and exploring deep learning approaches for improved predictive accuracy.
+
+🔗 References
+
+Sleep & Lifestyle Dataset (Kaggle):
+https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset
+
+Heart Disease Dataset (Kaggle):
+https://www.kaggle.com/datasets/aasheesh200/framingham-heart-study-dataset
